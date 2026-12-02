@@ -2,12 +2,14 @@
 ### **Period: 2022: 2024** 
 ### Introduction
 This dataset simulates the logistics operations of a trucking company over a three-year period from 2022 to 2024. It provides a comprehensive view of the company’s transportation and logistics activities, covering key operational entities and transactional records. The dataset is structured around six main reference tables: Customers, Drivers, Facilities, Trailers, Trucks & Routes, alongside transactional tables that capture day–to-day business activities.
+
 The primary Objective of this analysis is to evaluate the company’s operational and financial performance throughout the period. Specifically, the analysis will examine revenue generated across different customers, assess driver performance, evaluate truck 7 trailer utilization, monitor fuel consumption and maintenance costs, and investigate delivery efficiency and safety performance. Ultimately, the analysis aims to identify operational trends, highlight inefficiencies, uncover areas of improvement, and provide data-driven recommendations to support management decision-making and improve overall business performance.
 
 ### Tool:
 i.	Excel - Data cleaning, data transformation, analysis, and visualizations
+#### Excel File: [Click here](https://docs.google.com/spreadsheets/d/1luFahQuXxPQxXYMues86Var7Hcq-z9Sak_kzQzWWQLU/edit?usp=drive_link)
 
-**Data cleaning & preparations**
+### **Data cleaning & preparations**
 1.	New columns: 
 i.	Driver's name (Drivers table): Concatenated the driver's first & last names, which were in separate columns.
 ii.	Added Month and year columns in two tables: delivery events, driver’s monthly metrics. 
@@ -91,6 +93,7 @@ Tables: Trucks, Trips, Truck Utilization Metrics, Maintenance Records, Fuel Purc
 Business value: Identify underutilised assets, high-maintenance trucks and opportunities to improve fleet allocation.
 
 # 1. Executive Summary
+#### To get the full report: [click here](https://github.com/rwahito/Trucking-Company-Logistics/blob/main/Trucking%20Company%20Logistics%20Performance%20Report.pdf)
 The company generated $262.5M in revenue across 85,410 loads/trips over three years, operating 120 trucks, 180 trailers, 150 drivers, and 50 facilities. Performance is stable but flat: revenue moved less than 1% a year. The main findings:
 -	Revenue is flat. 2022 was the peak year ($87.85M); 2023 dipped 1.0% and 2024 recovered 0.9% to $87.72M.
 -	Contract business leads. Contract customers bring in 37.6% of revenue and 37.7% of loads.
@@ -108,4 +111,19 @@ The company generated $262.5M in revenue across 85,410 loads/trips over three ye
 6.	Review safety for repeat drivers and the DOT violation trend.
 7.	Reconcile the data sources noted in Section 7 so that one set of totals is used.
 
+## Dashboards
+### Overview
 
+<img width="733" height="340" alt="Overview" src="https://github.com/user-attachments/assets/7d2cc635-7808-4ea1-95bd-72c66a2601dd" />
+
+### Customers
+
+<img width="749" height="320" alt="Customer Performance" src="https://github.com/user-attachments/assets/ccf0ed65-8e84-436d-b3bf-999703901a3d" />
+
+### Driver
+
+<img width="617" height="296" alt="Drivers performance" src="https://github.com/user-attachments/assets/587d65a5-398a-441e-9d5d-138b1075254b" />
+
+### Maintenance
+
+<img width="716" height="335" alt="Maintenance" src="https://github.com/user-attachments/assets/d1276fdd-e5d8-4e32-b904-072572eaf0c8" />
