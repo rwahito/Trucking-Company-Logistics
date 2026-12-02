@@ -7,15 +7,13 @@ The primary Objective of this analysis is to evaluate the company’s operationa
 
 ### Tool:
 i.	Excel - Data cleaning, data transformation, analysis, and visualizations
-#### Excel File: [Click here](https://docs.google.com/spreadsheets/d/1luFahQuXxPQxXYMues86Var7Hcq-z9Sak_kzQzWWQLU/edit?usp=drive_link)
-
+- Excel File: [Click here](https://docs.google.com/spreadsheets/d/1luFahQuXxPQxXYMues86Var7Hcq-z9Sak_kzQzWWQLU/edit?usp=drive_link)
+- Dataset: [Click here](https://www.kaggle.com/datasets/yogape/logistics-operations-database)
 ### **Data cleaning & preparations**
-1.	New columns: 
-i.	Driver's name (Drivers table): Concatenated the driver's first & last names, which were in separate columns.
-ii.	Added Month and year columns in two tables: delivery events, driver’s monthly metrics. 
-iii.	Added a driver's tenure column in the drivers table to calculate the time the driver has been working with the company before their termination date.
-2.	Creating relationships between tables using Power Pivot
-
+1.	New columns:
+    - Driver's name (Drivers table): Concatenated the driver's first & last names, which were in separate columns.
+    - Added Month and year columns in two tables: delivery events, driver’s monthly metrics.
+    - Added a driver's tenure column in the drivers table to calculate the time the driver has been working with the company before their termination date.
 
 ### Relationships identified within the dataset: 
 1.	Delivery events [facility id] – facilities [facility id] *:1
