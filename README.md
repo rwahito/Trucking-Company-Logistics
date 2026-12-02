@@ -1,4 +1,4 @@
-## TRUCKING COMPANY LOGISTICS REPORT
+# TRUCKING COMPANY LOGISTICS REPORT
 ### **Period: 2022: 2024** 
 ### Introduction
 This dataset simulates the logistics operations of a trucking company over a three-year period from 2022 to 2024. It provides a comprehensive view of the company’s transportation and logistics activities, covering key operational entities and transactional records. The dataset is structured around six main reference tables: Customers, Drivers, Facilities, Trailers, Trucks & Routes, alongside transactional tables that capture day–to-day business activities.
@@ -9,10 +9,10 @@ i.	Excel - Data cleaning, data transformation, analysis, and visualizations
 
 **Data cleaning & preparations**
 1.	New columns: 
-i.	Drivers name (Drivers table): Concatenated the drivers first & last name which were in separate columns.
+i.	Driver's name (Drivers table): Concatenated the driver's first & last names, which were in separate columns.
 ii.	Added Month and year columns in two tables: delivery events, driver’s monthly metrics. 
-iii.	Added drivers tenure column in the drivers table: to calculate the time the driver has been working with the company before their termination date.
-2.	Creating relationships between tables using power pivot
+iii.	Added a driver's tenure column in the drivers table to calculate the time the driver has been working with the company before their termination date.
+2.	Creating relationships between tables using Power Pivot
 
 
 ### Relationships identified within the dataset: 
@@ -89,5 +89,23 @@ Objective: Determine whether the company's trucks are being used efficiently.
 12.	Are inactive trucks contributing to underutilization of the fleet?
 Tables: Trucks, Trips, Truck Utilization Metrics, Maintenance Records, Fuel Purchases.
 Business value: Identify underutilised assets, high-maintenance trucks and opportunities to improve fleet allocation.
+
+# 1. Executive Summary
+The company generated $262.5M in revenue across 85,410 loads/trips over three years, operating 120 trucks, 180 trailers, 150 drivers, and 50 facilities. Performance is stable but flat: revenue moved less than 1% a year. The main findings:
+-	Revenue is flat. 2022 was the peak year ($87.85M); 2023 dipped 1.0% and 2024 recovered 0.9% to $87.72M.
+-	Contract business leads. Contract customers bring in 37.6% of revenue and 37.7% of loads.
+-	Fleet utilization averages 83.0%, with a spread of about 13 points between the best and worst trucks.
+-	Maintenance cost $5.73M across 2,920 records, and 2024 spend fell 7.6% from 2023.
+-	Safety: 170 incidents recorded, led by DOT violations (39) and accidents (35).
+-	Driver on-time delivery rates are low (about 47–49% for the top 10), which needs 
+
+## Recommendations
+1.	Investigate on-time delivery. Confirm the metric, then find the causes by route, facility, and customer type.
+2.	Raise utilization in the weakest trucks. Moving the bottom 20 trucks toward the fleet average would add capacity without new equipment.
+3.	Grow beyond flat revenue. Contract work is the strongest segment, and Automotive and Food/Beverage are the strongest freight types.
+4.	Win back inactive customers (32 accounts), starting with larger names.
+5.	Plan for October peaks in staffing and maintenance, since it leads to revenue, trips, and maintenance costs.
+6.	Review safety for repeat drivers and the DOT violation trend.
+7.	Reconcile the data sources noted in Section 7 so that one set of totals is used.
 
 
